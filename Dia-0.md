@@ -1,0 +1,1 @@
+El día de hoy (Domingo 5 de mayo, 2019). Se ha añadido todo lo que se lleva realizado hasta el momento. El nucleo del juego se encuentra aparte porque se necesitan afinar e implementar muchas cosas, así se evita estropear el programa principal.
