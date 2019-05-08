@@ -1,0 +1,1 @@
+se han añadido algunos cambios al tablero, ahora es recursivo, también se ha manipulado parcialmente el archivo y se han implementado parcialmente los movimientos de los botones aunque ahún hay algún bug en esa pare 
